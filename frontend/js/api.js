@@ -1,4 +1,4 @@
-const API_BASE = "http://localhost:5000/api";
+const API_BASE = "https://lendly-hmfn.onrender.com/api";
 
 export function getSession() {
   return {

@@ -21,7 +21,7 @@ registerForm.addEventListener("submit", async (event) => {
 
     try {
 
-        const response = await fetch("http://localhost:5000/api/users", {
+        const response = await fetch("https://lendly-hmfn.onrender.com/api/users", {//http://localhost:5000
             method: "POST",
 
             headers: {
