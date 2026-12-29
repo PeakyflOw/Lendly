@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lendly — Items</title>
+  <link rel="stylesheet" href="/frontend/CSS/styles.css" />
+</head>
+<body>
+  <nav class="nav">
+    <strong>Lendly</strong>
+    <div class="nav-links">
+      <a href="index.html">Account</a>
+      <a href="items.html" class="active">Items</a>
+      <a href="requests.html">Requests</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div id="banner" class="banner"></div>
+
+    <section class="card">
+      <h2>List an Item</h2>
+      <form id="create-item-form" class="row">
+        <input type="text" name="name" placeholder="Item name" required />
+        <input type="text" name="category" placeholder="Category (e.g. Electronics)" required />
+        <input type="text" name="condition" placeholder="Condition (e.g. Good)" required />
+        <button type="submit">Add Item</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="row">
+        <h2>Available Items</h2>
+        <input id="search-input" type="search" placeholder="Filter by name or category..." />
+      </div>
+      <div id="items-list" class="cards" style="margin-top: 14px;"></div>
+    </section>
+  </main>
+
+  <script type="module" src="/frontend/js/items.js"></script>
+</body>
+</html>
